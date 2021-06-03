@@ -4,7 +4,7 @@ Welcome to the Web20 wiki!
 # Authentifizierung
 # Posts
 # Mentions
-Mentions sind in diesem Prototyp nicht möglich. Stattdessen konzeptuelle Idee:
-*<p>Kontaktbuch, in das sich Kontakte quasi selbst eintragen - Benutzer kann "Anforderungslink" für bestimmtes Netzwerk an Kontakt verschicken, und dieser trägt dann seinen Namen, Nachnamen und Nutzername beim angefragten Netzwerk selbst in das empfangene Formular ein (weil Kontakt weiß selbst seine Daten am besten)</p>
+<p>Mentions sind in diesem Prototyp nicht möglich. Stattdessen konzeptuelle Idee:</p>
+<p>Kontaktbuch, in das sich Kontakte quasi selbst eintragen - Benutzer kann "Anforderungslink" für bestimmtes Netzwerk an Kontakt verschicken, und dieser trägt dann seinen Namen, Nachnamen und Nutzername beim angefragten Netzwerk selbst in das empfangene Formular ein (weil Kontakt weiß selbst seine Daten am besten)</p>
 &#8594; Formular übermittelt beim Abschicken automatisch Eintrag an das Kontaktbuch
 
