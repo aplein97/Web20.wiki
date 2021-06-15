@@ -7,6 +7,18 @@ Derzeit unterstützt Megafon diese Funktionalität für Twitter, Mastodon und St
 # Authentifizierung und Autorisierung im Login
 Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig. 
 
+# Fehlermeldungen
+| HTTPS Statuscode |               Message              |   
+|------------------|:----------------------------------:|
+| 400              | Please enter username and password |   
+| 400              |                                    |   
+| 400              |                                    |   
+| 401              |                                    |   
+| 403              |         User does not exist        |   
+| 403              |         invalid credentials        |   
+| 404              |                                    |   
+| 500              |                                    |   
+
 # Posts
 
 # Mentions
