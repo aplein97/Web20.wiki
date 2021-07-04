@@ -9,10 +9,10 @@ Aufgabe dieses Projektes war es, einen Prototyp eines Interaccount Bots zwischen
 Die Wahl fiel auf Twitter als Player des Universe sowie auf Mastodon und Steemit als Vertreter des Fediverse. Insbesondere Twitter und Mastodon schienen gut zu vereinen zu sein, da Mastodon mit seinem Konzept ein Twitter-Pendant darstellt. Steemit machte währenddessen einen interessanten und vor allem in Hinblick auf Content recht flexiblen Eindruck, sodass es gut zu dem Twitter-Mastodon-Duo passen sollte.
 Vorgenommen wurden sich folgende Funktionalitäten:
 * aktiver Use Case: Übertragen eines Posts in alle 3 Netzwerke
-> * dafür Entwurf einer App 'Megafon', da mobiler Kontext zum Posten in sozialen Netzwerken mehr Sinn macht als am Desktop-PC
-> * Post-Inhalte werden in späterem Absatz "Posts" noch genauer thematisiert
+* dafür Entwurf einer App 'Megafon', da mobiler Kontext zum Posten in sozialen Netzwerken mehr Sinn macht als am Desktop-PC
+* Post-Inhalte werden in späterem Absatz "Posts" noch genauer thematisiert
 * Registrieren in passwortgeschützter App
-> * Ablegen der verschlüsselten Nutzerdaten in eigener Datenbank
+* Ablegen der verschlüsselten Nutzerdaten in eigener Datenbank
   
 # Authentifizierung und Autorisierung im Login
 Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig. 
