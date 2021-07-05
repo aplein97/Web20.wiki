@@ -46,3 +46,5 @@ Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bi
 <p>Je nach Netzwerk können die entsprechenden Usernamen des Kontakts dann beim Submitten aus dem Kontaktbuch abgerufen werden.</p>
 
 # Verantwortlichkeiten
+
+# Fazit
