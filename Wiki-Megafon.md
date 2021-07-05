@@ -13,6 +13,7 @@ Vorgenommen wurden sich folgende Funktionalitäten:
 * Post-Inhalte werden in späterem Absatz "Posts" noch genauer thematisiert
 * Registrieren in passwortgeschützter App
 * Ablegen der verschlüsselten Nutzerdaten in eigener Datenbank
+* ggf. zusätzl. Feature: netzwerkübergreifende Hashtag-Suche und Anzeigen der 5 beliebtesten Posts dieses Hashtags
   
 # Authentifizierung und Autorisierung im Login
 Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig. 
