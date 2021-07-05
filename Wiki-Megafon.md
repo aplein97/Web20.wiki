@@ -42,8 +42,8 @@ _<p>Autorin: Alexandra</p>_
 # Posts
 _<p>Autorin: Laura</p>_
 Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
-Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat eingegebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden. Außerdem wurde die Länge der Caption auf  Mastodon und Twitter hätten noch weitere Post-Einstellungen geboten (wie z.B. Umfragen etc.), die allerdings nicht mit Steemit bzw. untereinander vereinbar gewesen wären und somit ausgelassen wurden.
-<p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben.</p>
+Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat eingegebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden. Außerdem wurde die Länge der Caption auf 250 Zeichen begrenzt. Mastodon und Twitter hätten noch weitere Post-Einstellungen geboten (wie z.B. Umfragen etc.), die allerdings nicht mit Steemit bzw. untereinander vereinbar gewesen wären und somit ausgelassen wurden.
+<p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben und würde automatisch einen Post-Text vorschlagen: "Schau' mal, ich habe einen neuen Post auf Steemit verfasst. Klick' gerne mal rein! https://link-zum-steemit-post" Für diese Funktionalität ist im Prototyp allerdings lediglich der Switch zum Nutzen dieses Features vorhanden und wird im Backend aber noch nicht unterstützt.</p>
 
 # Mentions
 _<p>Autorin: Laura</p>_
@@ -54,7 +54,7 @@ _<p>Autorin: Laura</p>_
 <p>Je nach Netzwerk können die entsprechenden Usernamen des Kontakts dann beim Submitten aus dem Kontaktbuch abgerufen werden.</p>
 
 # Verantwortlichkeiten
-<p>Laura: Frontend API Fetches und Design, Logoentwurf und Mockups, PowerPoint-Slides der Zwischen- und Endpräsentationen, Organisieren des Servers</p>
+<p>Laura: Frontend API Fetches, Keychain und Design, Logoentwurf und Mockups, PowerPoint-Slides der Zwischen- und Endpräsentationen, Organisieren des Servers</p>
 <p>Clemens: Einrichten des Servers und der Db, Mastodon API</p>
 <p>Henrik: Twitter, Präsentationsvideo</p>
 <p>Alexandra: Einrichten der ersten groben App-Struktur, Encryption/Decryption, Megafon register/login, Steemit API</p>
