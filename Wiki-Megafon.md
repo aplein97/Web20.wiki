@@ -17,13 +17,17 @@ Vorgenommen wurden sich folgende Funktionalitäten:
 * ggf. zusätzl. Feature: netzwerkübergreifende Hashtag-Suche und Anzeigen der 5 beliebtesten Posts dieses Hashtags
 
 # Wahl der Technologien
+_<p>Autor: Clemens</p>_
   
 # Authentifizierung und Autorisierung im Login
+_<p>Autorin: Alexandra</p>_
 Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig.
 
 # Encryption/Decryption
+_<p>Autorin: Alexandra</p>_
 
 # Fehlermeldungen
+_<p>Autorin: Alexandra</p>_
 | HTTPS Statuscode |               Message              |   
 |------------------|:----------------------------------:|
 | 400              | Please enter username and password |   
