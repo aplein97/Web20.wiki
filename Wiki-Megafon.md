@@ -57,7 +57,7 @@ _<p>Autorin: Laura</p>_
 <p>Laura: Frontend API Fetches und Design, Logoentwurf und Mockups, PowerPoint-Slides der Zwischen- und Endpräsentationen, Organisieren des Servers</p>
 <p>Clemens: Einrichten des Servers und der Db, Mastodon API</p>
 <p>Henrik: Twitter, Präsentationsvideo</p>
-<p>Alex: Einrichten der ersten groben App-Struktur, Encryption/Decryption, Megafon register/login, Steemit API</p>
+<p>Alexandra: Einrichten der ersten groben App-Struktur, Encryption/Decryption, Megafon register/login, Steemit API</p>
 
 # Fazit
 _<p>Autorin: Laura</p>_
