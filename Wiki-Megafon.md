@@ -1,7 +1,7 @@
 Welcome to the Web20 wiki!
 
 # Einleitung
-Megafon soll die Möglichkeit bieten, einen Post einmalig zu verfassen und mit einem Klick in den ausgewählten Netzwerken zu posten.
+Die App _Megafon_ soll die Möglichkeit bieten, einen Post einmalig zu verfassen und mit einem Klick in den ausgewählten Netzwerken zu posten.
 Derzeit unterstützt Megafon diese Funktionalität für Twitter, Mastodon und Steemit. 
 
 # Aufgabenstellung und Ziel
