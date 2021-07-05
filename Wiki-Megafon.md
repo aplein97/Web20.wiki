@@ -14,6 +14,7 @@ Vorgenommen wurden sich folgende Funktionalitäten:
 * Post-Inhalte werden in späterem Absatz "Posts" noch genauer thematisiert
 * Registrieren in passwortgeschützter App
 * Ablegen der verschlüsselten Nutzerdaten in eigener Datenbank
+* Advertise-Funktionalität zum Bewerben eines Steemit-Posts auf Twitter und Mastodon
 * ggf. zusätzl. Feature: netzwerkübergreifende Hashtag-Suche und Anzeigen der 5 beliebtesten Posts dieses Hashtags
 
 # Wahl der Technologien
@@ -42,7 +43,7 @@ _<p>Autorin: Alexandra</p>_
 # Posts
 _<p>Autorin: Laura</p>_
 Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
-Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat eingegebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden. Außerdem wurde die Länge der Caption auf 250 Zeichen begrenzt. Mastodon und Twitter hätten noch weitere Post-Einstellungen geboten (wie z.B. Umfragen etc.), die allerdings nicht mit Steemit bzw. untereinander vereinbar gewesen wären und somit ausgelassen wurden.
+Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat einzugebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden. Außerdem wurde die Länge der Caption auf 250 Zeichen begrenzt. Mastodon und Twitter hätten noch weitere Post-Einstellungen geboten (wie z.B. Umfragen etc.), die allerdings nicht mit Steemit bzw. untereinander vereinbar gewesen wären und somit ausgelassen wurden.
 <p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben und würde automatisch einen Post-Text vorschlagen: "Schau' mal, ich habe einen neuen Post auf Steemit verfasst. Klick' gerne mal rein! https://link-zum-steemit-post" Für diese Funktionalität ist im Prototyp allerdings lediglich der Switch zum Nutzen dieses Features vorhanden und wird im Backend aber noch nicht unterstützt.</p>
 
 # Mentions
@@ -61,3 +62,8 @@ _<p>Autorin: Laura</p>_
 
 # Fazit
 _<p>Autorin: Laura</p>_
+Nach Abschluss dieser Gruppenarbeit lässt sich ein doch sehr positives Resümee ziehen. Die Zusammenarbeit untereinander funktionierte hervorragend, da alle zuverlässig und engagiert dabei waren. Ein regelmäßiges Gruppenmeeting im Sprachchannel auf Discord jeden Sonntag legte den Grundstein für ein konstantes Vorankommen, zu dem jede*r etwas beitragen konnte. Die Kommunikation über Discord erwies sich als sehr praktisch, da die Channel-Funktion hilfreich zum Gliedern der zusammengetragenen Informationen und Aufgaben war.
+<p>Der Prototyp im Endergebnis ist insgesamt zufriedenstellend, bietet aber noch Verbesserungspotenzial: Besonders hinsichtlich der Datensicherheit herrschten noch einige Unsicherheiten, wie genau die best practice umzusetzen sei. Auch die asynchrone Programmierung mit Promises bereitete einiges an Kopfzerbrechen - hier hätte eventuell ein Aufgreifen des Themas zu einem früheren Zeitpunkt den Einstieg erleichtert.</p>
+<p>Bedacht werden muss zudem der Prototyp-Status der App. Error-Handling und Logging sind nur rudimentär umgesetzt und auch der Nutzungs-"Flow" am Frontend ist noch nicht ausgereift (Weiterleitung zu entsprechenden Screens etc.)</p>
+<p>Von den vorgenommenen Aufgaben konnten alle bis auf die Advertise-Funktionalität und die Hashtag-Suche zumindest im Ansatz implementiert werden.
+<p>Zusammenfassend bietet die App "Megafon" eine spannende erste Umsetzung eines Interaccount Bots zwischen den Netzwerken Twitter, Mastodon und Steemit, auf deren Grundlage man zukünftig noch ausgereiftere Funktionalitäten realisieren kann.</p>
