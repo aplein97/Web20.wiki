@@ -5,6 +5,7 @@ Megafon soll die Möglichkeit bieten, einen Post einmalig zu verfassen und mit e
 Derzeit unterstützt Megafon diese Funktionalität für Twitter, Mastodon und Steemit. 
 
 # Aufgabenstellung und Ziel
+_<p>Autorin: Laura</p>_
 Aufgabe dieses Projektes war es, einen Prototyp eines Interaccount Bots zwischen jeweils mind. einem Netzwerk des Fediverse und des Universe zu kreieren.
 Die Wahl fiel auf Twitter als Player des Universe sowie auf Mastodon und Steemit als Vertreter des Fediverse. Insbesondere Twitter und Mastodon schienen gut zu vereinen zu sein, da Mastodon mit seinem Konzept ein Twitter-Pendant darstellt. Steemit machte währenddessen einen interessanten und vor allem in Hinblick auf Content recht flexiblen Eindruck, sodass es gut zu dem Twitter-Mastodon-Duo passen sollte.
 Vorgenommen wurden sich folgende Funktionalitäten:
@@ -35,10 +36,12 @@ Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die
 | 500              |                                    |   
 
 # Posts
+_<p>Autorin: Laura</p>_
 Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
 Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat eingegebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden.
 
 # Mentions
+_<p>Autorin: Laura</p>_
 <p>Mentions sind in diesem Prototyp nicht möglich. Stattdessen konzeptuelle Idee:</p>
 <p>Kontaktbuch innerhalb der App, in das sich Kontakte quasi selbst eintragen - App-Benutzer kann "Anforderungslink" für bestimmtes Netzwerk an Kontakt verschicken, und dieser trägt dann seinen Namen, Nachnamen und Nutzername des angefragten Netzwerks selbst in das empfangene Formular ein (weil Kontakt weiß selbst seine Daten am besten)</p>
 <p>&#8594; Formular übermittelt beim Abschicken automatisch Eintrag an das Kontaktbuch</p>
@@ -48,3 +51,4 @@ Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bi
 # Verantwortlichkeiten
 
 # Fazit
+_<p>Autorin: Laura</p>_
