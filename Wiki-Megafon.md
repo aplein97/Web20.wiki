@@ -22,7 +22,7 @@ _<p>Autor: Clemens</p>_
   
 # Authentifizierung und Autorisierung im Login
 _<p>Autorin: Alexandra</p>_
-Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig.
+Da Megafon die Möglichkeit bietet, über Accounts von dritten Netzwerken zu posten, muss die Möglichkeit gegeben sein, deren Daten zu verschlüsseln und wieder zu entschlüsseln. Dafür nutzen wir im Prototyp einen Key auf dem Server und den Verschlüsselungsstandard AES-256. Die Megafon Nutzerdaten werden mit scrypt gehasht. Für beides haben wir die nodejs-eigene crypto library verwendet.
 
 # Twitter
 _<p>Autor: Henrik</p>_
@@ -33,17 +33,17 @@ _<p>Autor: Clemens</p>_
 # Steemit
 _<p>Autorin: Alexandra</p>_
 
-# Fehlermeldungen
+# Fehlermeldungen unserer API Endpunkte ans Frontend
 _<p>Autorin: Alexandra</p>_
 | HTTPS Statuscode |               Message              |   
 |------------------|:----------------------------------:|
 | 400              | Please enter username and password |   
-| 400              |                                    |   
+| 400              | User could not be registered       |   
 | 400              |                                    |   
 | 401              |                                    |   
-| 403              |         User does not exist        |   
-| 403              |         invalid credentials        |   
-| 404              |                                    |   
+| 403              | User does not exist                |   
+| 403              | invalid credentials                |   
+| 403              | Invalid credentials for steemit    |   
 | 500              |                                    |   
 
 # Posts
