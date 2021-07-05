@@ -24,7 +24,13 @@ _<p>Autor: Clemens</p>_
 _<p>Autorin: Alexandra</p>_
 Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig.
 
-# Encryption/Decryption
+# Twitter
+_<p>Autor: Henrik</p>_
+
+# Mastodon
+_<p>Autor: Clemens</p>_
+
+# Steemit
 _<p>Autorin: Alexandra</p>_
 
 # Fehlermeldungen
