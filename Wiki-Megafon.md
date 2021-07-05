@@ -14,9 +14,13 @@ Vorgenommen wurden sich folgende Funktionalitäten:
 * Registrieren in passwortgeschützter App
 * Ablegen der verschlüsselten Nutzerdaten in eigener Datenbank
 * ggf. zusätzl. Feature: netzwerkübergreifende Hashtag-Suche und Anzeigen der 5 beliebtesten Posts dieses Hashtags
+
+# Wahl der Technologien
   
 # Authentifizierung und Autorisierung im Login
-Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig. 
+Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die Möglichkeit, über diese Accounts zu posten), war uns der Sicherheitsaspekt besonders wichtig.
+
+# Encryption/Decryption
 
 # Fehlermeldungen
 | HTTPS Statuscode |               Message              |   
@@ -31,7 +35,8 @@ Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die
 | 500              |                                    |   
 
 # Posts
-
+Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
+Geeinigt wurde sich auf 
 
 # Mentions
 <p>Mentions sind in diesem Prototyp nicht möglich. Stattdessen konzeptuelle Idee:</p>
@@ -40,3 +45,4 @@ Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die
 * App-Benutzer könnte dann zukünftig den gewünschten Kontakt über den entsprechenden (Vor-)Namen in einem Post erwähnen: @Name
 * Je nach Netzwerk können die entsprechenden Usernamen des Kontakts dann beim Submitten aus dem Kontaktbuch abgerufen werden.
 
+# Verantwortlichkeiten
