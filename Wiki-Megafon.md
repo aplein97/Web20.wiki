@@ -36,7 +36,7 @@ Da die Nutzerdaten von Megafon Zugriff auf mehrere Accounts bieten (genauer: die
 
 # Posts
 Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
-Geeinigt wurde sich auf 
+Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat eingegebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden.
 
 # Mentions
 <p>Mentions sind in diesem Prototyp nicht möglich. Stattdessen konzeptuelle Idee:</p>
