@@ -22,7 +22,7 @@ _<p>Autor: Clemens</p>_
   
 # Authentifizierung und Autorisierung im Login
 _<p>Autorin: Alexandra</p>_
-Da Megafon die Möglichkeit bietet, über Accounts von dritten Netzwerken zu posten, muss die Möglichkeit gegeben sein, deren Daten zu verschlüsseln und wieder zu entschlüsseln. Dafür nutzen wir im Prototyp einen Key auf dem Server und den Verschlüsselungsstandard AES-256. Die Megafon Nutzerdaten werden mit scrypt gehasht. Für beides haben wir die nodejs-eigene crypto library verwendet.
+Da Megafon die Möglichkeit bietet, über Accounts von dritten Netzwerken zu posten, muss die Möglichkeit gegeben sein, deren Daten zu verschlüsseln und wieder zu entschlüsseln. Dafür nutzen wir im Prototyp einen Key auf dem Server und den Verschlüsselungsstandard AES-256. Die Megafon Nutzerdaten werden mit scrypt gehasht. Für beides haben wir die nodejs-eigene crypto library verwendet. 
 
 # Twitter
 _<p>Autor: Henrik</p>_
@@ -32,6 +32,9 @@ _<p>Autor: Clemens</p>_
 
 # Steemit
 _<p>Autorin: Alexandra</p>_
+
+Die Dokumentation der vorhandenen und noch aktuellen Schnittstellen für Steemit war leider nicht besonders gut ausgearbeitet. Wir haben steem-js verwendet. Bei Steemit hat der Nutzer statt einem Passwort eine Liste von private und public keys, die ihm beim Registrieren ausgehändigt werden.
+Wir speichern und nutzen nur den sogenannten Posting Key.
 
 # Fehlermeldungen unserer API Endpunkte ans Frontend
 _<p>Autorin: Alexandra</p>_
