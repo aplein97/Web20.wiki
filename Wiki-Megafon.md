@@ -23,6 +23,8 @@ _<p>Autor: Clemens</p>_
 # Authentifizierung und Autorisierung im Login
 _<p>Autorin: Alexandra</p>_
 Da Megafon die Möglichkeit bietet, über Accounts von dritten Netzwerken zu posten, muss die Möglichkeit gegeben sein, deren Daten zu verschlüsseln und wieder zu entschlüsseln. Dafür nutzen wir im Prototyp einen Key auf dem Server und den Verschlüsselungsstandard AES-256. Die Megafon Nutzerdaten werden mit scrypt gehasht. Für beides haben wir die nodejs-eigene crypto library verwendet. 
+Im folgenden Diagramm wird der Ablauf vom Registrierungs- und Loginprozess für Megafon dargestellt. Beim Login erhält der Client (konkret: das Android Smartphone) ein JSON Web Token zurück (jwt), welches eine Stunde gültig ist. Das token wird im Client im Android Keystore gespeichert und bei allen Anfragen an die API mitgeschickt. So muss der Nutzer sich theoretisch nicht jedes Mal beim Schließen der App neu anmelden. 
+(...Diagramm)
 
 # Twitter
 _<p>Autor: Henrik</p>_
@@ -33,8 +35,9 @@ _<p>Autor: Clemens</p>_
 # Steemit
 _<p>Autorin: Alexandra</p>_
 
-Die Dokumentation der vorhandenen und noch aktuellen Schnittstellen für Steemit war leider nicht besonders gut ausgearbeitet. Wir haben steem-js verwendet. Bei Steemit hat der Nutzer statt einem Passwort eine Liste von private und public keys, die ihm beim Registrieren ausgehändigt werden.
+Die Dokumentation der vorhandenen und noch aktuellen Schnittstellen für Steemit war leider nicht besonders gut ausgearbeitet. Wir haben steem-js verwendet ([Steem-js](https://github.com/steemit/steem-js)). Bei Steemit hat der Nutzer statt einem Passwort eine Liste von private und public keys, die ihm beim Registrieren ausgehändigt werden.
 Wir speichern und nutzen nur den sogenannten Posting Key.
+(...Diagramm)
 
 # Fehlermeldungen unserer API Endpunkte ans Frontend
 _<p>Autorin: Alexandra</p>_
