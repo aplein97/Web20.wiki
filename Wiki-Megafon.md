@@ -66,9 +66,9 @@ Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bi
 <p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben und würde automatisch einen Post-Text vorschlagen: "Schau' mal, ich habe einen neuen Post auf Steemit verfasst. Klick' gerne mal rein! https://link-zum-steemit-post" Für diese Funktionalität ist im Prototyp allerdings lediglich der Switch zum Nutzen dieses Features vorhanden und wird im Backend aber noch nicht unterstützt.</p>
 Zudem hat man sich konzeptionell darauf geeinigt, das Zusammenspiel der Netzwerke beim Posting wie folgend zu regeln:
 <ul>
-* Nur Twitter u. Mastodon ausgewählt: Begrenzung der Zeichenzahl auf 250.
-* Alle drei ausgewählt und Post länger als 250 Zeichen: Advertise-Funktionalität automatisch aktiviert, Twitter u. Mastodon bekommen Teaser-Text zu Post auf Steemit
-* Alle drei ausgewählt und Post kürzer als 250 Zeichen: Popup-Dialog "Möchtest du diesen Post auf allen Netzwerken posten?"
+<li>Nur Twitter u. Mastodon ausgewählt: Begrenzung der Zeichenzahl auf 250.</li>
+<li>Alle drei ausgewählt und Post länger als 250 Zeichen: Advertise-Funktionalität automatisch aktiviert, Twitter u. Mastodon bekommen Teaser-Text zu Post auf Steemit</li>
+<li>Alle drei ausgewählt und Post kürzer als 250 Zeichen: Popup-Dialog "Möchtest du diesen Post auf allen Netzwerken posten?"</li>
 </ul>
 <p>
 Funktionell arbeitet der Protoyp noch etwas eingeschränkt: Postet man auf allen Netzwerken gleichzeitig, kann man bisher lediglich nur die Caption ausfüllen, da unser Handling von Twitter und Mastodon noch keine weiteren Post-Inhalte verarbeitet. Theoretisch sollen aber alle ausfüllbaren Felder der App in alle Netzwerke zu übertragen sein - der Post-Titel und/oder die Hashtags würden bei Twitter und Mastodon mit in die Caption transferiert werden.</p>
