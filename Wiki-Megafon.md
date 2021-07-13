@@ -63,11 +63,11 @@ _<p>Autorin: Alexandra</p>_
 _<p>Autorin: Laura</p>_
 Das Posting auf den jeweiligen Netzwerken Twitter, Mastodon und Steemit soll mithilfe von Megafon vereint werden. Dafür mussten Gemeinsamkeiten der Post-Möglichkeiten gefunden und einzelne zusätzliche Einstellungen ausgeschlossen werden.
 Geeinigt wurde sich auf das Eintragen einer Bild-URL (da man auf Steemit kein Bild hochladen kann), eines Post-Titels, eines Post-Bodys (Caption) und separat einzugebenen Hashtags. All diese Inhalte würden auf alle drei Netzwerke übertragen werden. Außerdem wurde die Länge der Caption auf 250 Zeichen begrenzt. Mastodon und Twitter hätten noch weitere Post-Einstellungen geboten (wie z.B. Umfragen etc.), die allerdings nicht mit Steemit bzw. untereinander vereinbar gewesen wären und somit ausgelassen wurden.
-<p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben und würde automatisch einen Post-Text vorschlagen: "Schau' mal, ich habe einen neuen Post auf Steemit verfasst. Klick' gerne mal rein! https://link-zum-steemit-post" Für diese Funktionalität ist im Prototyp allerdings lediglich der Switch zum Nutzen dieses Features vorhanden und wird im Backend aber noch nicht unterstützt.</p>
-Zudem hat man sich konzeptionell darauf geeinigt, das Zusammenspiel der Netzwerke beim Posting wie folgend zu regeln:
+<p>Als zusätzliches Feature der App wurde eine advertise-Funktionalität erdacht. Diese soll dazu dienen, einen im Schnitt eher langen Steemit-Post auf den Postlängen-beschränkten Netzwerken Twitter und Mastodon zu bewerben und würde automatisch einen teaserhaften Post-Text vorschlagen: "Schau' mal, ich habe einen neuen Post auf Steemit verfasst. Klick' gerne mal rein! https://link-zum-steemit-post" Für diese Funktionalität ist im Prototyp allerdings lediglich der Switch zum Nutzen dieses Features vorhanden und wird im Backend noch nicht unterstützt.</p>
+Zudem hat man sich konzeptionell darauf geeinigt, das Zusammenspiel der Netzwerke beim Posting wie folgt zu regeln:
 <ul>
 <li>Nur Twitter u. Mastodon ausgewählt: Begrenzung der Zeichenzahl auf 250.</li>
-<li>Alle drei ausgewählt und Post länger als 250 Zeichen: Advertise-Funktionalität automatisch aktiviert, Twitter u. Mastodon bekommen Teaser-Text zu Post auf Steemit</li>
+<li>Alle drei ausgewählt und Post länger als 250 Zeichen: Advertise-Funktionalität automatisch aktiviert, Twitter u. Mastodon bekommen Teaser-Text zu Steemit-Post</li>
 <li>Alle drei ausgewählt und Post kürzer als 250 Zeichen: Popup-Dialog "Möchtest du diesen Post auf allen Netzwerken posten?"</li>
 </ul>
 <p>
