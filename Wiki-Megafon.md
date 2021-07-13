@@ -30,6 +30,8 @@ Im folgenden Diagramm wird der Ablauf vom Registrierungs- und Loginprozess für 
 # Twitter
 _<p>Autor: Henrik</p>_
 
+![post Twitter](https://github.com/aplein97/Web20/blob/main/src/images/post_to_Twitter.png)
+
 # Mastodon
 _<p>Autor: Clemens</p>_
 
@@ -38,7 +40,9 @@ _<p>Autorin: Alexandra</p>_
 
 Die Dokumentation der vorhandenen und noch aktuellen Schnittstellen für Steemit war leider nicht besonders gut ausgearbeitet. Wir haben steem-js verwendet ([Steem-js](https://github.com/steemit/steem-js)). Bei Steemit hat der Nutzer statt einem Passwort eine Liste von private und public keys, die ihm beim Registrieren ausgehändigt werden.
 Wir speichern und nutzen nur den sogenannten Posting Key.
-(...Diagramm)
+
+
+![post Steemit](https://github.com/aplein97/Web20/blob/main/src/images/post_to_Steemit.png)
 
 # Fehlermeldungen unserer API Endpunkte ans Frontend
 _<p>Autorin: Alexandra</p>_
