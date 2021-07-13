@@ -19,6 +19,7 @@ Vorgenommen wurden sich folgende Funktionalitäten:
 
 # Wahl der Technologien
 _<p>Autor: Clemens</p>_
+Aus eigenem Interesse und aufgrund der Anwendungsfälle, haben wir uns dazu entschieden dem Nutzer eine Android Applikation vorzulegen. Diese, von jetzt an als Frontend bezeichnet, beinhaltet die komplette graphische Übersicht und Schnittstelle des Nutzers mit unserem Backend. Das Frontend wurde mit dem Open Source Framework React Native entwickelt, da ein Teil des Teams bereits Erfahrungen mit diesem besaß. Da die von uns genutzten API-Implementierungen der sozialen Netzwerke auf nodejs basieren, setzten wir einen Server für das Backend auf. Auf diesem läuft die Server Applikation auf nodejs Basis und eine MongoDB Datenbank für das Usermanagement. Aufgrund der höheren Flexibilität der abzulegenden Datensätze und um Erfahrungswerte zu sammeln, haben wir uns gegen eine klassische relationale Datenbank und für eine MongoDB Datenbank entschieden.
   
 # Authentifizierung und Autorisierung im Login
 _<p>Autorin: Alexandra</p>_
@@ -34,6 +35,8 @@ _<p>Autor: Henrik</p>_
 
 # Mastodon
 _<p>Autor: Clemens</p>_
+Für den Zugriff auf die Mastodon-API haben wir die folgende Javascript Implementierung genutzt: https://github.com/mastodon/mastodon-api. Da der Prototyp jedoch lediglich einen Bruchteil der umgesetzten API-Funktionalitäten benötigt, haben wir eine eigene minimalistische Variante als Wrapper um die API-Implementierung geschrieben.
+Die Mastodon API ermöglicht es jedem Nutzer beliebigen Applikationen Zugriff auf bestimmt Funktionen seines Accounts zu gewähren. Dafür ist die Ausführung des OAuth2-Protokolls nötig (s. Grafik). Die dabei generierten Tokens (Id, AccessToken, clientSecret) werden verschlüsselt in der Datenbank des Backends abgelegt und lediglich für das Ausführen des Postens dort entnommen und entschlüsselt.
 
 ![post Mastodon](https://github.com/aplein97/Web20/blob/main/src/images/backend_postToMastodon.jpg)
 
