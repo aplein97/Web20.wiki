@@ -35,6 +35,8 @@ _<p>Autor: Henrik</p>_
 # Mastodon
 _<p>Autor: Clemens</p>_
 
+![post Mastodon](https://github.com/aplein97/Web20/blob/main/src/images/backend_postToMastodon.jpg)
+
 # Steemit
 _<p>Autorin: Alexandra</p>_
 
