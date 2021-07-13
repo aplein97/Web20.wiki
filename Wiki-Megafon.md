@@ -24,7 +24,7 @@ _<p>Autor: Clemens</p>_
 _<p>Autorin: Alexandra</p>_
 Da Megafon die Möglichkeit bietet, über Accounts von dritten Netzwerken zu posten, muss die Möglichkeit gegeben sein, deren Daten zu verschlüsseln und wieder zu entschlüsseln. Dafür nutzen wir im Prototyp einen Key auf dem Server und den Verschlüsselungsstandard AES-256. Die Megafon Nutzerdaten werden mit scrypt gehasht. Für beides haben wir die nodejs-eigene crypto library verwendet. 
 Im folgenden Diagramm wird der Ablauf vom Registrierungs- und Loginprozess für Megafon dargestellt. Beim Login erhält der Client (konkret: das Android Smartphone) ein JSON Web Token zurück (jwt), welches eine Stunde gültig ist und in dem die UserId enthalten ist. Das token wird im Client im Android Keystore gespeichert und bei allen Anfragen an die API mitgeschickt. So muss der Nutzer sich theoretisch nicht jedes Mal beim Schließen der App neu anmelden. 
-![] (images/login_register_Megafon.png)
+![] (src/images/login_register_Megafon.png)
 
 # Twitter
 _<p>Autor: Henrik</p>_
